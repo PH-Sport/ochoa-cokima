@@ -83,6 +83,13 @@ caen la web y el correo.
 
 En la misma cuenta está `phsport.es`, que caduca el 2027-03-02 y es de otro proyecto.
 
+**Los certificados de las tres webs los emite y renueva Vercel solo** (Let's Encrypt). Los avisos de
+DonDominio de «certificado SSL a punto de caducar» son de su hosting, que ya no sirve ninguna web: no hay
+que hacer nada con ellos. El 2026-12-01 el cliente renovó el de `grupotombo.com` en DonDominio, hasta junio
+de 2027. No hacía falta, pero tampoco cambia nada: ese mismo día la web seguía en Vercel con su
+certificado de Let's Encrypt y el correo en `mx01`. Lo que no conviene es dar de baja el hosting de
+DonDominio sin mirar antes si el correo va en el mismo plan.
+
 ---
 
 ## 2. Reservas y medición
